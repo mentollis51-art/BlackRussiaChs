@@ -1,0 +1,3 @@
+blacklist.db
+__pycache__/
+.env
