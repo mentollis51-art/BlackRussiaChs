@@ -11,7 +11,7 @@ from aiogram.fsm.storage.memory import MemoryStorage
 
 # ================== НАСТРОЙКИ ==================
 BOT_TOKEN = "ВСТАВЬ_СЮДА_ТОКЕН"
-SUPER_ADMIN_IDS = [123456789]  # <-- твой ID
+SUPER_ADMIN_IDS = [7698964385]  # <-- твой ID
 BLACKLIST_PHOTO = ""  # общая ава для записей БЕЗ медиа (file_id или URL). Пусто = без фото
 # ===============================================
 
